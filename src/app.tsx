@@ -50,7 +50,9 @@ const handleCursorMove = (e: React.MouseEvent<HTMLElement>) => {
   <Experience />
   <Achievements />
   <Contact />
+ 
 </main>
+ <Footer/>
     </>
   )
 }

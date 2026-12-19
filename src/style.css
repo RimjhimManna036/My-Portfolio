@@ -1600,3 +1600,51 @@ body::after {
 .contact-info:hover {
   transform: translateY(-10px);
 }
+
+.thank-you {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 0;
+  animation: footerTextReveal 3s steps(35, end) forwards;
+}
+
+@keyframes footerTextReveal {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.footer .thank-you {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 12px auto 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #4da6ff;
+  animation: thankYouReveal 3s steps(36, end) both;
+}
+
+@keyframes thankYouReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer .thank-you {
+    white-space: normal;
+    text-align: center;
+  }
+}
+.footer .love {
+  color: #ff0000 !important;
+  
+}
