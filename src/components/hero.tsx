@@ -50,7 +50,7 @@ onMouseLeave={handleMouseLeave}>
             <img
               src="/public/Profile.webp"
               alt="Rimjhim Manna"
-              className="Profile-image"
+              className="public/Profile-image"
             />
           </div>
 
