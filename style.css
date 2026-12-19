@@ -235,25 +235,23 @@ ul {
 
 
 /* =========================================================
-   BACKGROUND GLOW
+   MOVING CODE BACKGROUND
 ========================================================= */
 
-.background-glow {
+
+.code-rain-background {
     position: absolute;
+    top: 0;
+    left: 0;
 
-    width: 650px;
-    height: 650px;
+    width: 100%;
+    height: 100%;
 
-    left: 50%;
-    top: 38%;
+    object-fit: cover;
+    object-position: center;
 
-    transform: translate(-50%, -50%);
-
-    border-radius: 50%;
-
-    background: rgba(0, 115, 255, 0.07);
-
-    filter: blur(90px);
+    z-index: 0;
+    opacity: 0.25;
 
     pointer-events: none;
 }
