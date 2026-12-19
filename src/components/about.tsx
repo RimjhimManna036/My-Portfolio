@@ -8,7 +8,7 @@ export default function About() {
 
       <div className="about-content">
         <div className="about-image">
-          <img src="/public/Profile.webp" alt="Rimjhim Manna" />
+          <img src="/Profile.webp" alt="Rimjhim Manna" />
         </div>
 
         <div className="about-text">

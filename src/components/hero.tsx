@@ -48,9 +48,9 @@ const handleMouseLeave = (e: React.MouseEvent<HTMLDivElement>) => {
           onMouseMove={handleMouseMove}
 onMouseLeave={handleMouseLeave}>
             <img
-              src="/public/Profile.webp"
+              src="/Profile.webp"
               alt="Rimjhim Manna"
-              className="public/Profile.webp"
+              className="profile-image"
             />
           </div>
 

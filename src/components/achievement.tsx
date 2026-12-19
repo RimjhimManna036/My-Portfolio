@@ -4,7 +4,7 @@ const achievements = [
     title: "Featured in GRAFFITI'26",
     description:
       "My writing was officially published in our college magazine GRAFFITI'26, giving me the opportunity to showcase my creativity and writing.",
-    link: "public/documents/publication.pdf",
+    link: "/documents/publication.pdf",
     linkText: 'View Publication'
   },
   {
@@ -12,7 +12,7 @@ const achievements = [
     title: 'Academic Excellence',
     description:
       'Secured 1st position in my school and received a Merit Award from my Block (Kolaghat, East Midnapore) for my Higher Secondary performance.',
-    link: 'public/documents/HS Achievements .pdf',
+    link: '/documents/HS Achievements .pdf',
     linkText: 'View My Recognition'
   },
   {
@@ -20,7 +20,7 @@ const achievements = [
     title: 'Gold Medal',
     description:
       'Achieved a Gold Medal in the International English Olympiad. Preparing for the examination helped me strengthen my English language skills and improve my grammatical knowledge, vocabulary, and understanding of the language.',
-    link: 'public/documents/IEO Cetificate.webp',
+    link: '/documents/IEO Cetificate.webp',
     linkText: 'View My Recognition',
     gold: true
   }
