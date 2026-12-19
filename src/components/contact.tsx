@@ -34,40 +34,7 @@ export default function Contact() {
           </a>
         </div>
 
-        <div className="contact-form">
-          <h3>Send Me a Message</h3>
-
-          <form onSubmit={submit}>
-            <input
-              type="text"
-              placeholder="Your Name"
-              required
-            />
-
-            <input
-              type="email"
-              placeholder="Your Email"
-              required
-            />
-
-            <textarea
-              placeholder="Your Message"
-              rows={6}
-              required
-            />
-
-            <button type="submit">
-              Send Message →
-            </button>
-
-            {sent && (
-              <p className="form-note">
-                Your form is valid, but it has not been sent.
-                Connect an email service to enable delivery.
-              </p>
-            )}
-          </form>
-        </div>
+       
       </div>
     </section>
   )
